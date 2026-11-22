@@ -1049,6 +1049,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "DRVUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 5,
+    "minGridStep": 0.0002,
+    "currentPrice": 0
+  },
   "DUSKUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,

@@ -785,6 +785,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "KCSUSDTM": {
+    "exchange": "KUCN",
+    "minOrderSize": 0.1,
+    "minGridStep": 0.002,
+    "currentPrice": 0
+  },
   "KGENUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 10,
