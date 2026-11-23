@@ -271,7 +271,7 @@
   },
   "ANTUSDT": {
     "exchange": "BYBT",
-    "minOrderSize": 0.1,
+    "minOrderSize": 0.005,
     "minGridStep": 0.02,
     "currentPrice": 0
   },
