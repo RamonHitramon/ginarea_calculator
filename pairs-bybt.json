@@ -983,6 +983,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "DELLUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 0.01,
+    "minGridStep": 0.02,
+    "currentPrice": 0
+  },
   "DEXEUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.1,
@@ -1233,6 +1239,12 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.0002,
+    "currentPrice": 0
+  },
+  "FLNCUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 0.1,
+    "minGridStep": 0.002,
     "currentPrice": 0
   },
   "FLOCKUSDT": {
