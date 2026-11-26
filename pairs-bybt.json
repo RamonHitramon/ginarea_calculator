@@ -2717,6 +2717,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "SSVUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 0.01,
+    "minGridStep": 0.002,
+    "currentPrice": 0
+  },
   "STABLEUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 10,

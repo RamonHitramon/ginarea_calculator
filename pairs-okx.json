@@ -1757,6 +1757,12 @@
     "minGridStep": 0.02,
     "currentPrice": 0
   },
+  "SSV-USDT-SWAP": {
+    "exchange": "OKX",
+    "minOrderSize": 0.1,
+    "minGridStep": 0.002,
+    "currentPrice": 0
+  },
   "STABLE-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 100,
