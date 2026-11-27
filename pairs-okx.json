@@ -254,7 +254,7 @@
   "AZTEC-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 100,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "BABY-USDT-SWAP": {
@@ -314,7 +314,7 @@
   "BICO-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "BIGTIME-USDT-SWAP": {
@@ -800,7 +800,7 @@
   "GRAM-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "GRASS-USDT-SWAP": {
@@ -1442,7 +1442,7 @@
   "PONS-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "POPCAT-USDT-SWAP": {
@@ -1658,7 +1658,7 @@
   "SKUU-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.1,
-    "minGridStep": 0.02,
+    "minGridStep": 0.002,
     "currentPrice": 0
   },
   "SKY-USDT-SWAP": {
