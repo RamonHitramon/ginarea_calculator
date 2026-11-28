@@ -857,6 +857,12 @@
     "minGridStep": 0.02,
     "currentPrice": 0
   },
+  "COOKIEUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 1,
+    "minGridStep": 2e-06,
+    "currentPrice": 0
+  },
   "COREUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.1,
@@ -2747,12 +2753,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "STORJUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "STOUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -2859,12 +2859,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "TOWNSUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "TRBUSDT": {
