@@ -2,7 +2,7 @@
   "0G-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "1INCH-USDT-SWAP": {
@@ -584,7 +584,7 @@
   "DOS-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "DOT-USDT-SWAP": {
@@ -1148,7 +1148,7 @@
   "MON-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "MOODENG-USDT-SWAP": {
@@ -1202,7 +1202,7 @@
   "MUU-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.01,
-    "minGridStep": 0.02,
+    "minGridStep": 0.002,
     "currentPrice": 0
   },
   "MVLL-USDT-SWAP": {
