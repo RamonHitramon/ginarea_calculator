@@ -821,6 +821,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "GTLB-USDT-SWAP": {
+    "exchange": "OKX",
+    "minOrderSize": 0.1,
+    "minGridStep": 0.002,
+    "currentPrice": 0
+  },
   "H-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 100,

@@ -887,6 +887,12 @@
     "minGridStep": 2e-06,
     "currentPrice": 0
   },
+  "CRDOUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 0.01,
+    "minGridStep": 0.02,
+    "currentPrice": 0
+  },
   "CROSSUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
