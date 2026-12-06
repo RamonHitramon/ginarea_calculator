@@ -3023,6 +3023,12 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
+  "VELOUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 10,
+    "minGridStep": 2e-06,
+    "currentPrice": 0
+  },
   "VELVETUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 10,
