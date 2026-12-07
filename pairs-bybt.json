@@ -95,6 +95,12 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
+  "1000XECUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 10,
+    "minGridStep": 2e-06,
+    "currentPrice": 0
+  },
   "1INCHUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.1,

@@ -626,7 +626,7 @@
   "EIGEN-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "ENA-USDT-SWAP": {
@@ -1568,7 +1568,7 @@
   "RLS-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 100,
-    "minGridStep": 2e-06,
+    "minGridStep": 2e-07,
     "currentPrice": 0
   },
   "ROBO-USDT-SWAP": {
