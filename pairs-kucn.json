@@ -1217,12 +1217,6 @@
     "minGridStep": 0.02,
     "currentPrice": 0
   },
-  "SNXXUSDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 0.1,
-    "minGridStep": 0.002,
-    "currentPrice": 0
-  },
   "SOLUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 0.1,
