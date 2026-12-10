@@ -80,7 +80,7 @@
   "AGLD-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "AI-USDT-SWAP": {
@@ -530,7 +530,7 @@
   "CVX-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "CYPH-USDT-SWAP": {
@@ -710,7 +710,7 @@
   "FET-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "FIL-USDT-SWAP": {
@@ -842,7 +842,7 @@
   "HMSTR-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 100,
-    "minGridStep": 2e-07,
+    "minGridStep": 2e-08,
     "currentPrice": 0
   },
   "HOME-USDT-SWAP": {
@@ -926,7 +926,7 @@
   "JCT-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1000,
-    "minGridStep": 2e-06,
+    "minGridStep": 2e-07,
     "currentPrice": 0
   },
   "JELLYJELLY-USDT-SWAP": {
@@ -1058,7 +1058,7 @@
   "LPT-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "LTC-USDT-SWAP": {
@@ -1382,7 +1382,7 @@
   "PENDLE-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "PENG-USDT-SWAP": {
@@ -1550,7 +1550,7 @@
   "RESOLV-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "RIVER-USDT-SWAP": {
@@ -1787,6 +1787,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "STRN-USDT-SWAP": {
+    "exchange": "OKX",
+    "minOrderSize": 10,
+    "minGridStep": 2e-05,
+    "currentPrice": 0
+  },
   "STX-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
@@ -1982,7 +1988,7 @@
   "WLFI-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "WOO-USDT-SWAP": {
