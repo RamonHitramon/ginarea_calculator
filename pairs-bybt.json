@@ -929,12 +929,6 @@
     "minGridStep": 0.002,
     "currentPrice": 0
   },
-  "CTCUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "CTRUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 10,
@@ -1065,12 +1059,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.02,
-    "currentPrice": 0
-  },
-  "DRIFTUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "DRVUSDT": {
@@ -1395,12 +1383,6 @@
     "exchange": "BYBT",
     "minOrderSize": 1,
     "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
-  "GUNUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "GWEIUSDT": {
@@ -1845,12 +1827,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
-  "MAVIAUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "MAVUSDT": {
@@ -2363,12 +2339,6 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
-  "PUFFERUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "PUMPFUNUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 100,
@@ -2655,12 +2625,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.01,
     "minGridStep": 0.02,
-    "currentPrice": 0
-  },
-  "SNTUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "SNXUSDT": {
