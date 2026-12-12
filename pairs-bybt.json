@@ -2327,6 +2327,12 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
+  "PREDICTUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 5,
+    "minGridStep": 0.0002,
+    "currentPrice": 0
+  },
   "PRLUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
