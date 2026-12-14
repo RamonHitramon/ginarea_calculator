@@ -1286,7 +1286,7 @@
   "NVDL-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.1,
-    "minGridStep": 0.02,
+    "minGridStep": 0.002,
     "currentPrice": 0
   },
   "O-USDT-SWAP": {
@@ -1424,7 +1424,7 @@
   "PIPPIN-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "PLTR-USDT-SWAP": {
@@ -1437,12 +1437,6 @@
     "exchange": "OKX",
     "minOrderSize": 10,
     "minGridStep": 2e-06,
-    "currentPrice": 0
-  },
-  "PNUT-USDT-SWAP": {
-    "exchange": "OKX",
-    "minOrderSize": 10,
-    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "POL-USDT-SWAP": {
