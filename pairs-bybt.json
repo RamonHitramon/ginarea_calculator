@@ -1796,7 +1796,7 @@
   "LYNUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
-    "minGridStep": 2e-05,
+    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "MAGICUSDT": {
