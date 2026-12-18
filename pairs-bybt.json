@@ -167,6 +167,12 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
+  "AEONUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 10,
+    "minGridStep": 2e-05,
+    "currentPrice": 0
+  },
   "AEROUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -1793,12 +1799,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "LYNUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-06,
-    "currentPrice": 0
-  },
   "MAGICUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -2285,12 +2285,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "PNUTUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "POLUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -2636,6 +2630,12 @@
   "SNDKUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.01,
+    "minGridStep": 0.02,
+    "currentPrice": 0
+  },
+  "SNDQUSDT": {
+    "exchange": "BYBT",
+    "minOrderSize": 0.05,
     "minGridStep": 0.02,
     "currentPrice": 0
   },

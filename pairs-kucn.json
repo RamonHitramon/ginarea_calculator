@@ -827,12 +827,6 @@
     "minGridStep": 2e-06,
     "currentPrice": 0
   },
-  "LYNUSDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 10,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "LYTEUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 0.1,
