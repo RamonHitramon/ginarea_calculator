@@ -167,12 +167,6 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
-  "AEONUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "AEROUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -200,12 +194,6 @@
   "AIOUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 10,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "AIOZUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
@@ -2435,12 +2423,6 @@
     "minGridStep": 0.002,
     "currentPrice": 0
   },
-  "RESOLVUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "REUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -2679,12 +2661,6 @@
     "exchange": "BYBT",
     "minOrderSize": 1,
     "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
-  "SOPHUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "SOXLUSDT": {
