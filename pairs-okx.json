@@ -1907,6 +1907,12 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
+  "USAR-USDT-SWAP": {
+    "exchange": "OKX",
+    "minOrderSize": 0.1,
+    "minGridStep": 0.002,
+    "currentPrice": 0
+  },
   "USELESS-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
