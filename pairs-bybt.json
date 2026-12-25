@@ -647,12 +647,6 @@
     "minGridStep": 0.002,
     "currentPrice": 0
   },
-  "BOBAUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "BOMEUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 100,
@@ -1409,12 +1403,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "HEIUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "HEMIUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -1937,12 +1925,6 @@
     "minGridStep": 2e-06,
     "currentPrice": 0
   },
-  "MOVRUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
   "MRNAUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.01,
@@ -2031,12 +2013,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.002,
-    "currentPrice": 0
-  },
-  "NESAUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "NIGHTUSDT": {

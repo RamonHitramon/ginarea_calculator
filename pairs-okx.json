@@ -206,7 +206,7 @@
   "ATOM-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "AUCTION-USDT-SWAP": {
@@ -476,7 +476,7 @@
   "COMP-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.1,
-    "minGridStep": 0.02,
+    "minGridStep": 0.002,
     "currentPrice": 0
   },
   "CORE-USDT-SWAP": {
@@ -758,7 +758,7 @@
   "GALA-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 2e-06,
+    "minGridStep": 2e-07,
     "currentPrice": 0
   },
   "GAS-USDT-SWAP": {
@@ -1262,7 +1262,7 @@
   "NES-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "NG-USDT-SWAP": {
@@ -1478,7 +1478,7 @@
   "PROVE-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "PUMP-USDT-SWAP": {
@@ -1916,7 +1916,7 @@
   "UP-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 10,
-    "minGridStep": 0.0002,
+    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "USAR-USDT-SWAP": {
