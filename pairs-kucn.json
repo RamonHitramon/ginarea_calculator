@@ -17,12 +17,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "2U2USDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 100,
-    "minGridStep": 2e-06,
-    "currentPrice": 0
-  },
   "4USDTM": {
     "exchange": "KUCN",
     "minOrderSize": 10,
@@ -32,12 +26,6 @@
   "ACEUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 0.1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "AEONUSDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 10,
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
@@ -192,12 +180,6 @@
     "currentPrice": 0
   },
   "AVNTUSDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 10,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "AXISUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 10,
     "minGridStep": 2e-05,
@@ -1434,12 +1416,6 @@
     "currentPrice": 0
   },
   "XDCUSDTM": {
-    "exchange": "KUCN",
-    "minOrderSize": 100,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "XDPUSDTM": {
     "exchange": "KUCN",
     "minOrderSize": 100,
     "minGridStep": 2e-05,
