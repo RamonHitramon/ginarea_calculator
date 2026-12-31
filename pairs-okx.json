@@ -881,12 +881,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "INIT-USDT-SWAP": {
-    "exchange": "OKX",
-    "minOrderSize": 10,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "INJ-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 0.1,
@@ -1550,7 +1544,7 @@
   "RENDER-USDT-SWAP": {
     "exchange": "OKX",
     "minOrderSize": 1,
-    "minGridStep": 0.002,
+    "minGridStep": 0.0002,
     "currentPrice": 0
   },
   "RESOLV-USDT-SWAP": {
