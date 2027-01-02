@@ -239,12 +239,6 @@
     "minGridStep": 0.0002,
     "currentPrice": 0
   },
-  "ALPINEUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 0.1,
-    "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
   "ALTUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -417,12 +411,6 @@
     "exchange": "BYBT",
     "minOrderSize": 1,
     "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
-  "AVAAIUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "AVAUSDT": {
@@ -1529,12 +1517,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "INXUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-06,
-    "currentPrice": 0
-  },
   "IOSTUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 1,
@@ -2037,12 +2019,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.002,
-    "currentPrice": 0
-  },
-  "NOMUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 10,
-    "minGridStep": 2e-06,
     "currentPrice": 0
   },
   "NOTUSDT": {
@@ -2711,12 +2687,6 @@
     "minGridStep": 2e-05,
     "currentPrice": 0
   },
-  "STOUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
-    "currentPrice": 0
-  },
   "STRKUSDT": {
     "exchange": "BYBT",
     "minOrderSize": 0.1,
@@ -2799,12 +2769,6 @@
     "exchange": "BYBT",
     "minOrderSize": 0.1,
     "minGridStep": 0.0002,
-    "currentPrice": 0
-  },
-  "THEUSDT": {
-    "exchange": "BYBT",
-    "minOrderSize": 1,
-    "minGridStep": 2e-05,
     "currentPrice": 0
   },
   "TIAUSDT": {
